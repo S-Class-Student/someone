@@ -12,7 +12,7 @@ I.chatplus = '<path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l1-4.2A8 8 0 1 1 20 12z"/><
 const ic = (n,s=20,f=false)=>`<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`;
 
 const AV = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="9.3" r="4.4"/><path d="M2 25c0-6.3 4.4-9.4 10-9.4s10 3.1 10 9.4z"/></svg>';
-const KEY = "galaxy-event-v2";
+const KEY = "galaxy-event-v3";
 let S;
 try { S = JSON.parse(localStorage.getItem(KEY)); } catch(e){}
 if (!S) S = { posts: JSON.parse(JSON.stringify(SEED_POSTS)), chats: JSON.parse(JSON.stringify(CHATS)), liked:{}, myNick:{}, sms: JSON.parse(JSON.stringify(SMS)) };
