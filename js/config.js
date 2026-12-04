@@ -368,3 +368,10 @@ const DUNGEON_CAFE = {
   footerLinks: ["카페 이용약관", "게시중단 요청"],
   footerText:  "카페 내 공략 모집은 회원 간 정보 교환이며, 실제 진입 허가는 헌터 협회에서 확인하세요."
 };
+
+// 카카오톡 (안 씀)
+const ME = { name: "나" };
+const CHATS = [
+  { id: "c1", name: "친구", status: "", unread: 0,
+    msgs: [{ from: "them", text: "안녕", time: "오후 1:00" }] }
+];
